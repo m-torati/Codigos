@@ -1,0 +1,22 @@
+# Visual Studio / .NET build outputs
+[Bb]in/
+[Oo]bj/
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+*.pdb
+*.exe
+*.cache
+
+# Java compiled output
+*.class
+target/
+out/
+
+# IDE and operating system local files
+.idea/
+*.iml
+.DS_Store
+Thumbs.db
